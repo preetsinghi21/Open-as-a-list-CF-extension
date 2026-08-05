@@ -4,12 +4,12 @@
 
 ---
 
-## ✨ Why Open as a List?
+## Why Open as a List?
 When practicing virtual contests, training sets, or topic problem lists on Codeforces, repeatedly clicking back and forth between problem pages slows down your workflow. **Open as a List** compiles all problem statements from your active view into a seamless reading environment, complete with local caching, instant search, and export utilities—while preserving Codeforces' minimalist aesthetic and typography.
 
 ---
 
-## 🚀 Key Features
+## Key Features
 
 ### 1. Native Codeforces Visual Language
 * **Zero UI Clutter:** No floating widgets, intrusive popups, or dashboard cards.
@@ -65,7 +65,7 @@ Because this extension uses Chrome's developer mode, **you can install and run i
 2. Browse to and select the extracted `Open-as-a-list-CF-extension` folder (the folder containing `manifest.json`).
 3. Click **Select Folder** (or **Open**).
 
- 🎉 **You're done!** The extension icon will now appear in your browser, and it is actively listening for Codeforces pages.
+  **You're done!** The extension icon will now appear in your browser, and it is actively listening for Codeforces pages.
 
 ---
 
@@ -84,11 +84,18 @@ Because this extension uses Chrome's developer mode, **you can install and run i
 
 ---
 
-## 🤝 Contributing & Customization
+## Contributing & Customization
 Feel free to fork this repository and customize styles or keyboard shortcuts to fit your workflow!
 - **Core Content Scripts:** Located in `content/content.js` and `content/content.css`.
 - **Reader Interface:** Located in `list/list.html`, `list/list.css`, and associated modular scripts (`queue.js`, `db.js`, `search.js`, `export.js`).
 - **Icons:** Automatically built using vanilla Python via `icons/generate_icons.py`.
 
 ---
-*Built with ❤️ by competitive programmers, for competitive programmers.*
+*Built with love by competitive programmer, for competitive programmers.*
+
+it will look like this after installing:-
+<img width="1236" height="635" alt="image" src="https://github.com/user-attachments/assets/200aa526-27fc-4b92-9ba4-1f5a159cd1d7" />
+click on list 
+<img width="1069" height="920" alt="image" src="https://github.com/user-attachments/assets/884ed66b-cec2-4d6d-b482-3f75a1f5e2b0" />
+this is what you will see , hope you take a good use of it 
+
