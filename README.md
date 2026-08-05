@@ -41,7 +41,7 @@ When practicing virtual contests, training sets, or topic problem lists on Codef
 
 ---
 
-## 🛠️ Step-by-Step Installation Guide (Free / No Web Store Needed!)
+## Step-by-Step Installation Guide (Free / No Web Store Needed!)
 
 Because this extension uses Chrome's developer mode, **you can install and run it completely free forever** without requiring an upload to the official Chrome Web Store! It works on **Google Chrome**, **Brave**, **Microsoft Edge**, and any Chromium-based browser.
 
@@ -69,7 +69,7 @@ Because this extension uses Chrome's developer mode, **you can install and run i
 
 ---
 
-## 📖 How to Use on Codeforces
+## How to Use on Codeforces
 
 1. Navigate to any problemset page on Codeforces, such as:
    * **Main Problemset:** [https://codeforces.com/problemset](https://codeforces.com/problemset)
