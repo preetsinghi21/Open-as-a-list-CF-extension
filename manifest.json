@@ -1,0 +1,50 @@
+{
+  "manifest_version": 3,
+  "name": "Codeforces Problem Pack",
+  "version": "1.0.0",
+  "description": "Open every problem from a filtered Codeforces problemset or contest as one continuous scrollable page in native styling.",
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "permissions": [
+    "storage",
+    "unlimitedStorage",
+    "tabs"
+  ],
+  "host_permissions": [
+    "*://codeforces.com/*",
+    "*://*.codeforces.com/*",
+    "*://codeforces.org/*",
+    "*://*.codeforces.org/*"
+  ],
+  "background": {
+    "service_worker": "background/service_worker.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "*://codeforces.com/*",
+        "*://*.codeforces.com/*"
+      ],
+      "js": ["content/content.js"],
+      "css": ["content/content.css"],
+      "run_at": "document_idle"
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "list/list.html",
+        "list/*",
+        "icons/*",
+        "vendor/*"
+      ],
+      "matches": [
+        "*://codeforces.com/*",
+        "*://*.codeforces.com/*"
+      ]
+    }
+  ]
+}

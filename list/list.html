@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Codeforces - Show as List</title>
+  <link rel="stylesheet" href="list.css">
+</head>
+<body>
+  <header class="top-toolbar" id="toolbar">
+    <div class="toolbar-main">
+      <div class="problem-counter" id="problem-count">Problems (0)</div>
+      
+      <div class="search-section">
+        <label for="search-input" class="visually-hidden">Search problems</label>
+        <span class="search-prefix">Search</span>
+        <input type="text" id="search-input" placeholder="" autocomplete="off" spellcheck="false" title="Shortcut: / or Ctrl+F">
+        <span id="search-status" class="search-status-counter" style="display:none;"></span>
+      </div>
+
+      <div class="export-actions">
+        <a href="#" id="action-copy" title="Copy entire document with formatting">Copy</a> <span class="sep">|</span> 
+        <a href="#" id="action-html" title="Download standalone offline HTML">HTML</a> <span class="sep">|</span> 
+        <a href="#" id="action-md" title="Download converted Markdown">Markdown</a> <span class="sep">|</span> 
+        <a href="#" id="action-txt" title="Download plain text file">TXT</a> <span class="sep">|</span> 
+        <a href="#" id="action-pdf" title="Export as PDF using Print">PDF</a> <span class="sep">|</span> 
+        <a href="#" id="action-refresh" class="refresh-link" title="Clear cache and re-download statements">Refresh cache</a>
+      </div>
+    </div>
+
+    <div class="progress-section" id="progress-container">
+      <div class="progress-status" id="progress-text">Loading... 0 / 0</div>
+      <div class="progress-bar-track" id="progress-bar-track">
+        <div class="progress-bar-fill" id="progress-bar-fill"></div>
+      </div>
+    </div>
+  </header>
+
+  <hr class="toolbar-divider">
+
+  <main id="problems-container" class="problems-main-container" role="main" aria-label="Problem Statements">
+    <div id="loading-initial" class="empty-state">Loading problemset...</div>
+  </main>
+
+  <script src="mathjax_config.js"></script>
+  <script src="../vendor/mathjax/es5/tex-chtml.js"></script>
+  <script src="db.js"></script>
+  <script src="queue.js"></script>
+  <script src="search.js"></script>
+  <script src="export.js"></script>
+  <script src="list.js"></script>
+</body>
+</html>
